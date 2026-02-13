@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  
+}
+
+.principal {
+  width: 100%;      
+  min-height: 100vh;
+  background-color: purple;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.cuadro1 {
+  background-color: lightgray;
+  padding: 20px;
+  }
+  .cuadro2 {
+  background-color: gray;
+  padding: 20px;
+}
+
+.italia {
+  background-color: green;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.jugadores {
+  background-color: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+}
+
+.card {
+  text-align: center;
+  margin: 10px;
+}
+
+.foto {
+  width: 80px;
+  height: 80px;
+  background-color: black;
+  border-radius: 50%;
+  margin: auto;
+}
+
+.year {
+  background-color: red;
+  color: white;
+  text-align: center;
+  padding: 15px;
+
+}
+
+.campeon {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+.cuadro {
+  width: 50%;
+  height: 120px;
+  background-color: white;
+  border-radius: 15px;
+  margin: 20px auto;
+}
+
+.menu {
+  background-color: green;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+}
